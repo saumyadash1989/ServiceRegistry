@@ -1,0 +1,15 @@
+apiVersion : apps/v1
+kind : Deployment
+metadata:
+  name: discoverService
+  spec:
+    selector:
+      matchLabels:
+        app: discoverService
+        template :
+          metadata:
+            labels:
+              app: discoverService
+              spec :
+                containers:
+                  name: discoverService
